@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Football World - موقع كرة قدم تجريبي احترافي">
+  <title>Football World | عالم كرة القدم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#home"><span class="brand-ball">⚽</span> Football <b>World</b></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">الرئيسية</a>
+        <a href="#matches">المباريات</a>
+        <a href="#standings">الترتيب</a>
+        <a href="#players">اللاعبون</a>
+        <a href="#news">الأخبار</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل الوضع">☾</button>
+        <button class="search-btn" id="openSearch">⌕</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <span class="eyebrow">⚽ FOOTBALL WORLD 2026</span>
+        <h1>كل تفاصيل كرة القدم<br><span>في مكان واحد</span></h1>
+        <p>مباريات، ترتيب، نجوم وأخبار في واجهة حديثة وسريعة ومتجاوبة مع الهاتف والكمبيوتر.</p>
+        <div class="hero-actions">
+          <a href="#matches" class="btn btn-primary">شاهد المباريات</a>
+          <a href="#news" class="btn btn-glass">آخر الأخبار</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24+</strong><span>فريقًا</span></div>
+          <div><strong>12</strong><span>مباراة</span></div>
+          <div><strong>8</strong><span>نجوم</span></div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#matches">↓</a>
+    </section>
+
+    <section class="section container" id="matches">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">MATCH CENTER</span>
+          <h2>المباريات القادمة</h2>
+        </div>
+        <button class="outline-btn" id="showAllMatches">عرض الكل</button>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter active" data-filter="all">الكل</button>
+        <button class="filter" data-filter="egypt">مصر</button>
+        <button class="filter" data-filter="spain">إسبانيا</button>
+        <button class="filter" data-filter="england">إنجلترا</button>
+      </div>
+
+      <div class="match-grid" id="matchGrid">
+        <article class="match-card" data-league="egypt">
+          <div class="match-top"><span>الدوري المصري</span><b>اليوم</b></div>
+          <div class="teams">
+            <div><span class="team-logo red">أ</span><strong>الأهلي</strong></div>
+            <div class="match-time"><b>20:00</b><span>ملعب القاهرة</span></div>
+            <div><span class="team-logo white">ز</span><strong>الزمالك</strong></div>
+          </div>
+          <button class="details-btn" data-match="الأهلي × الزمالك">تفاصيل المباراة</button>
+        </article>
+
+        <article class="match-card" data-league="spain">
+          <div class="match-top"><span>الدوري الإسباني</span><b>غدًا</b></div>
+          <div class="teams">
+            <div><span class="team-logo blue-red">ب</span><strong>برشلونة</strong></div>
+            <div class="match-time"><b>22:00</b><span>ملعب كامب</span></div>
+            <div><span class="team-logo white">ر</span><strong>ريال مدريد</strong></div>
+          </div>
+          <button class="details-btn" data-match="برشلونة × ريال مدريد">تفاصيل المباراة</button>
+        </article>
+
+        <article class="match-card" data-league="england">
+          <div class="match-top"><span>الدوري الإنجليزي</span><b>السبت</b></div>
+          <div class="teams">
+            <div><span class="team-logo red">ل</span><strong>ليفربول</strong></div>
+            <div class="match-time"><b>21:30</b><span>أنفيلد</span></div>
+            <div><span class="team-logo sky">م</span><strong>مانشستر سيتي</strong></div>
+          </div>
+          <button class="details-btn" data-match="ليفربول × مانشستر سيتي">تفاصيل المباراة</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="standings">
+      <div class="container">
+        <div class="section-head light">
+          <div>
+            <span class="section-kicker">LEAGUE TABLE</span>
+            <h2>ترتيب الفرق</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>الفريق</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>نقاط</th></tr></thead>
+            <tbody>
+              <tr><td class="rank">1</td><td>🏆 الأهلي</td><td>8</td><td>6</td><td>2</td><td><b>20</b></td></tr>
+              <tr><td class="rank">2</td><td>⚽ الزمالك</td><td>8</td><td>5</td><td>2</td><td><b>17</b></td></tr>
+              <tr><td class="rank">3</td><td>🟢 بيراميدز</td><td>8</td><td>4</td><td>3</td><td><b>15</b></td></tr>
+              <tr><td class="rank">4</td><td>🔵 الاتحاد</td><td>8</td><td>4</td><td>1</td><td><b>13</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="players">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">TOP PLAYERS</span>
+          <h2>نجوم الكرة</h2>
+        </div>
+      </div>
+      <div class="player-grid">
+        <article class="player-card"><div class="player-art p1">⚽</div><div><span>مهاجم</span><h3>محمد صلاح</h3><p>سرعة • إنهاء • صناعة فرص</p></div></article>
+        <article class="player-card"><div class="player-art p2">⭐</div><div><span>مهاجم</span><h3>نجم عالمي</h3><p>مهارة • تسديد • تحرك</p></div></article>
+        <article class="player-card"><div class="player-art p3">🧤</div><div><span>حارس</span><h3>حارس المرمى</h3><p>تصديات • تركيز • قيادة</p></div></article>
+        <article class="player-card"><div class="player-art p4">🏃</div><div><span>وسط</span><h3>صانع الألعاب</h3><p>تمرير • رؤية • تحكم</p></div></article>
+      </div>
+    </section>
+
+    <section class="section news-section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">FOOTBALL NEWS</span>
+            <h2>آخر الأخبار</h2>
+          </div>
+          <button class="outline-btn" id="loadNews">المزيد</button>
+        </div>
+        <div class="news-grid">
+          <article class="news-card featured"><div class="news-image">🏟️</div><div class="news-body"><span>تحليل</span><h3>كيف تصنع فريقًا قويًا داخل الملعب؟</h3><p>نظرة تعليمية على التنظيم، الضغط، وبناء الهجمة.</p><button class="read-btn">اقرأ المزيد ←</button></div></article>
+          <article class="news-card"><div class="news-image">🏆</div><div class="news-body"><span>بطولات</span><h3>أهم عناصر المنافسة في البطولات</h3><p>الاستمرارية والانضباط يصنعان الفارق.</p><button class="read-btn">اقرأ المزيد ←</button></div></article>
+          <article class="news-card"><div class="news-image">📊</div><div class="news-body"><span>إحصائيات</span><h3>لماذا أصبحت الأرقام مهمة في كرة القدم؟</h3><p>تعرف على دور البيانات في تحليل الأداء.</p><button class="read-btn">اقرأ المزيد ←</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <div>
+        <span class="section-kicker">STAY UPDATED</span>
+        <h2>خليك دايمًا في قلب الحدث ⚡</h2>
+        <p>اكتب بريدك الإلكتروني لتجربة نموذج الاشتراك.</p>
+      </div>
+      <form id="subscribeForm">
+        <input id="emailInput" type="email" placeholder="البريد الإلكتروني" required>
+        <button class="btn btn-primary" type="submit">اشترك الآن</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><a class="brand" href="#top"><span class="brand-ball">⚽</span> Football <b>World</b></a><p>مشروع واجهة أمامية تجريبي باستخدام HTML وCSS وJavaScript.</p></div>
+      <div class="footer-links"><a href="#home">الرئيسية</a><a href="#matches">المباريات</a><a href="#standings">الترتيب</a><a href="#news">الأخبار</a></div>
+    </div>
+    <div class="copyright">© 2026 Football World — مشروع تجريبي</div>
+  </footer>
+
+  <div class="search-modal" id="searchModal" aria-hidden="true">
+    <div class="search-box">
+      <button class="close-btn" id="closeSearch">×</button>
+      <h3>ابحث داخل الموقع</h3>
+      <input id="siteSearch" type="search" placeholder="مثال: الأهلي، برشلونة، الأخبار...">
+      <div id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
