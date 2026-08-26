@@ -1,0 +1,12 @@
+h1{text-align: center;color: red;}
+body{background-image:url(img.jpg) ;}
+a{color: red;}
+
+
+
+
+a:hover{
+    background-color: red;
+    color: white;
+
+}
